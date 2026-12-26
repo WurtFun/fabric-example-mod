@@ -41,7 +41,7 @@ jobs:
       - name: Build
         run: ./gradlew build --no-daemon --stacktrace
 
-      - name: Upload JAR
+      - name: Upload
         uses: actions/upload-artifact@v6
         with:
           name: OhMySkyblockIRC-26.3
